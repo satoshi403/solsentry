@@ -9,7 +9,7 @@ Run it first, get a map of what to look at closely, then bring in the heavier to
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/solsentry
+git clone https://github.com/satoshi403/solsentry
 cd solsentry
 pip install -e .
 ```
